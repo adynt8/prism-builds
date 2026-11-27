@@ -1,4 +1,6 @@
 # prism-builds
 
-Built `prism.js` for Prism, downloaded by the Prism loader at launch.
-Generated output only; nothing here is edited by hand.
+What the Prism loader and plugin browser download:
+
+- `prism.js`: the Prism runtime (generated; don't edit).
+- `plugins/`: the plugin store. See [plugins/README.md](plugins/README.md) to add one.
