@@ -10,3 +10,9 @@ an older build keep working. They are no longer updated. The live ones are in
 requests go.
 
 The website moved to [prism-site](https://github.com/adynt8/prism-site).
+
+`store/store.json` (with `store.json.sig`) is the signed store list installs
+trust: every plugin pinned to the fingerprint of its reviewed code, and the
+block list. It's made by the Sign store workflow in `adynt8/prism`.
+
+`test/` holds the Guard Check plugin, installed only from Prism's Safety page.
