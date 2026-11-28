@@ -1,7 +1,11 @@
 # prism-builds
 
-What the Prism loader and plugin browser download:
+The built Prism runtime that phones download: `prism.js`. It's generated from
+`adynt8/prism`; don't edit it here.
 
-- `prism.js`: the Prism runtime (generated; don't edit).
-- `plugins/`: the plugin store. See [plugins/README.md](plugins/README.md) to add one.
-- `themes/`: the theme store. See [themes/README.md](themes/README.md) to add one.
+`plugins/` and `themes/` are frozen copies kept so that phones still running
+an older build keep working. They are no longer updated. The live ones are in
+[prism-store](https://github.com/adynt8/prism-store), and that's where pull
+requests go.
+
+The website moved to [prism-site](https://github.com/adynt8/prism-site).
