@@ -1,0 +1,1 @@
+{"v":1,"platform":"desktop","seq":1795851965,"sha256":"ad114fa3ca2b9947b74cf4cfdd3244b6da1781da88c09c91d7b396750a701557","sig":"MEYCIQDXfXBJy/FidV/8EnNIbuJj0qfTwJU+CVExi70vLRIu2gIhALA/2F2Q+Orje8CLaSgwi8+JUqPC4voQHeoephL1BUgV"}
