@@ -7,7 +7,7 @@
    "description": "Replaces Discord's font with one built into your device. Code stays monospaced.",
    "version": "1.0.1",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
    "settings": [
@@ -75,7 +75,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
     }
    ],
    "sha256": "7429d32be58553ded1ecec426958e9b58987269ebb8d620b4a6a301709925036"
@@ -86,7 +86,7 @@
    "description": "Hides extras you may not want: the gift button, nameplates, avatar decorations, profile effects, server tags, the typing line, Nitro offers, the shop button and pop-up tips.",
    "version": "2.1.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "Only hides things on your own screen. Screens already open update when you reopen them.",
    "settings": [
@@ -225,11 +225,11 @@
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Prism carries out. It can't run anything of its own."
+     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Prism has a name for, and only on your screen."
+     "detail": "Only parts Pillar has a name for, and only on your screen."
     },
     {
      "title": "Nothing leaves your device",
@@ -244,7 +244,7 @@
    "description": "Shows a server's online and total member counts next to its name.",
    "version": "1.1.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "Counts come from what Discord has already loaded, so the online number can take a moment to appear after opening a server.",
    "settings": [
@@ -303,7 +303,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
     }
    ],
    "sha256": "7aa86fc860ea456d658b3045677ec2516dbb2a3915662ff4569ede3fbfc32001"
@@ -314,7 +314,7 @@
    "description": "One button to mark every unread channel and DM as read.",
    "version": "1.1.1",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "This tells Discord you've read everything, and it can't be undone. It only runs when you tap the button.",
    "settings": [
@@ -345,10 +345,10 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
     }
    ],
-   "sha256": "81766732bc94840b0193c7d0893b9310356e3fe6bfd2065123f5743ab41a39f3"
+   "sha256": "a5441fe9223ef6ac0204cb5f868ceb535fa6238ab9afb081e01725878d8573e6"
   },
   {
    "id": "text-size",
@@ -356,7 +356,7 @@
    "description": "Scales Discord's text up or down.",
    "version": "1.0.1",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
    "settings": [
@@ -412,7 +412,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
     }
    ],
    "sha256": "730044029b71008e64e6d0121bc438745d5cb811d85c5588eb63a8215601816f"
@@ -423,7 +423,7 @@
    "description": "Gives text that has no colour of its own an accent colour.",
    "version": "1.0.1",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
    "settings": [
@@ -483,7 +483,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
     }
    ],
    "sha256": "240c96b3dfc0ea64d96116091911f36df25062f5a17cc3aa752971c0fe634fa2"
@@ -496,7 +496,7 @@
    "description": "Palette by Catppuccin (MIT).",
    "version": "1.0.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "palette": {
     "bg": "#1e1e2e",
@@ -517,7 +517,7 @@
    "description": "Palette by Dracula Theme (MIT).",
    "version": "1.0.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "palette": {
     "bg": "#282a36",
@@ -538,7 +538,7 @@
    "description": "Pure black, for OLED screens.",
    "version": "1.0.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "palette": {
     "bg": "#000000",
@@ -579,7 +579,7 @@
    "description": "Palette by Arctic Ice Studio (MIT).",
    "version": "1.0.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "palette": {
     "bg": "#2e3440",
@@ -600,7 +600,7 @@
    "description": "Palette by Rosé Pine (MIT).",
    "version": "1.0.0",
    "authors": [
-    "Prism"
+    "Pillar"
    ],
    "palette": {
     "bg": "#191724",
