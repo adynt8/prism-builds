@@ -1,6 +1,6 @@
 # prism-builds
 
-The built Prism runtimes that installs download: `prism.js` (iPhone) and
+The built Pillar runtimes that installs download: `prism.js` (iPhone) and
 `prism-desktop.js` (desktop). They are generated from
 `adynt8/prism`; don't edit them here.
 
@@ -15,4 +15,4 @@ The website moved to [prism-site](https://github.com/adynt8/prism-site).
 trust: every plugin pinned to the fingerprint of its reviewed code, and the
 block list. It's made by the Sign store workflow in `adynt8/prism`.
 
-`test/` holds the Guard Check plugin, installed only from Prism's Safety page.
+`test/` holds the Guard Check plugin, installed only from Pillar's Safety page.
