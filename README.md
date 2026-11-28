@@ -1,7 +1,8 @@
 # prism-builds
 
-The built Prism runtime that phones download: `prism.js`. It's generated from
-`adynt8/prism`; don't edit it here.
+The built Prism runtimes that installs download: `prism.js` (iPhone) and
+`prism-desktop.js` (desktop). They are generated from
+`adynt8/prism`; don't edit them here.
 
 `plugins/` and `themes/` are frozen copies kept so that phones still running
 an older build keep working. They are no longer updated. The live ones are in
