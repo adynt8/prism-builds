@@ -1,0 +1,602 @@
+{
+ "v": 1,
+ "plugins": [
+  {
+   "id": "custom-font",
+   "name": "Custom Font",
+   "description": "Replaces Discord's font with one built into iOS. Code stays monospaced.",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
+   "settings": [
+    {
+     "key": "font",
+     "label": "Font",
+     "type": "select",
+     "default": "Avenir Next",
+     "options": [
+      {
+       "label": "System (San Francisco)",
+       "value": "System"
+      },
+      {
+       "label": "Avenir Next",
+       "value": "Avenir Next"
+      },
+      {
+       "label": "Futura",
+       "value": "Futura"
+      },
+      {
+       "label": "Gill Sans",
+       "value": "Gill Sans"
+      },
+      {
+       "label": "Georgia",
+       "value": "Georgia"
+      },
+      {
+       "label": "Baskerville",
+       "value": "Baskerville"
+      },
+      {
+       "label": "Chalkboard SE",
+       "value": "Chalkboard SE"
+      },
+      {
+       "label": "Menlo",
+       "value": "Menlo"
+      }
+     ]
+    }
+   ],
+   "platforms": [
+    "ios"
+   ],
+   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/custom-font.js",
+   "privacy": [
+    {
+     "title": "Runs code",
+     "detail": "A script, read by a reviewer before it was listed."
+    },
+    {
+     "title": "Changes how text looks",
+     "detail": "It doesn't read what the text says."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+    }
+   ],
+   "sha256": "7429d32be58553ded1ecec426958e9b58987269ebb8d620b4a6a301709925036"
+  },
+  {
+   "id": "declutter",
+   "name": "Declutter",
+   "description": "Hides extras you may not want: the gift button, nameplates, avatar decorations, profile effects, server tags, the typing line, Nitro offers, the shop button and pop-up tips.",
+   "version": "2.1.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "Only hides things on your own screen. Screens already open update when you reopen them.",
+   "settings": [
+    {
+     "key": "gift",
+     "label": "Hide the gift button",
+     "description": "In the message box",
+     "type": "switch",
+     "default": true
+    },
+    {
+     "key": "nameplates",
+     "label": "Hide nameplates",
+     "description": "The decorative backgrounds behind names in lists",
+     "type": "switch",
+     "default": true
+    },
+    {
+     "key": "decorations",
+     "label": "Hide avatar decorations",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "effects",
+     "label": "Hide profile effects",
+     "description": "Animated effects on profiles",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "tags",
+     "label": "Hide server tags",
+     "description": "The small server badges next to names",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "typing",
+     "label": "Hide the typing line",
+     "description": "\"Someone is typing\" above the message box",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "upsells",
+     "label": "Hide Nitro offers",
+     "description": "On your profile and in settings",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "shop",
+     "label": "Hide the shop button",
+     "description": "On your own profile tab",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "orbs",
+     "label": "Hide the Orbs balance",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "tips",
+     "label": "Hide pop-up tips",
+     "description": "The bubbles that point at new features",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "newBadges",
+     "label": "Hide \"NEW\" labels",
+     "type": "switch",
+     "default": false
+    },
+    {
+     "key": "nudges",
+     "label": "Hide chat banners",
+     "description": "Suggestions above the message box",
+     "type": "switch",
+     "default": false
+    }
+   ],
+   "rules": [
+    {
+     "hide": "gift-button",
+     "when": "gift"
+    },
+    {
+     "hide": "nameplates",
+     "when": "nameplates"
+    },
+    {
+     "hide": "avatar-decorations",
+     "when": "decorations"
+    },
+    {
+     "hide": "profile-effects",
+     "when": "effects"
+    },
+    {
+     "hide": "server-tags",
+     "when": "tags"
+    },
+    {
+     "hide": "typing-indicator",
+     "when": "typing"
+    },
+    {
+     "hide": "nitro-upsells",
+     "when": "upsells"
+    },
+    {
+     "hide": "shop-button",
+     "when": "shop"
+    },
+    {
+     "hide": "orbs-balance",
+     "when": "orbs"
+    },
+    {
+     "hide": "tips",
+     "when": "tips"
+    },
+    {
+     "hide": "new-badges",
+     "when": "newBadges"
+    },
+    {
+     "hide": "chat-nudges",
+     "when": "nudges"
+    }
+   ],
+   "privacy": [
+    {
+     "title": "No code",
+     "detail": "It's a list of instructions that Prism carries out. It can't run anything of its own."
+    },
+    {
+     "title": "Hides or shows parts of Discord",
+     "detail": "Only parts Prism has a name for, and only on your screen."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "It has no way to connect to the internet or read your account."
+    }
+   ],
+   "main": ""
+  },
+  {
+   "id": "member-count",
+   "name": "Member Count",
+   "description": "Shows a server's online and total member counts next to its name.",
+   "version": "1.1.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "Counts come from what Discord has already loaded, so the online number can take a moment to appear after opening a server.",
+   "settings": [
+    {
+     "key": "show",
+     "label": "Next to the server name",
+     "type": "select",
+     "default": "both",
+     "options": [
+      {
+       "label": "Online and members",
+       "value": "both"
+      },
+      {
+       "label": "Members only",
+       "value": "members"
+      },
+      {
+       "label": "Online only",
+       "value": "online"
+      },
+      {
+       "label": "Off",
+       "value": "off"
+      }
+     ]
+    },
+    {
+     "key": "chatHeader",
+     "label": "Discord's member count in the chat header",
+     "description": "Turns on Discord's own, normally hidden, count under the channel name",
+     "type": "switch",
+     "default": true
+    }
+   ],
+   "platforms": [
+    "ios"
+   ],
+   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/member-count.js",
+   "privacy": [
+    {
+     "title": "Runs code",
+     "detail": "A script, read by a reviewer before it was listed."
+    },
+    {
+     "title": "Hides or shows parts of Discord",
+     "detail": "Only on your screen."
+    },
+    {
+     "title": "Reads text on your screen",
+     "detail": "To find the text it changes. What it reads stays on your device."
+    },
+    {
+     "title": "Reads from Discord: which server you're looking at, server names, server member counts",
+     "detail": "It stays on your device."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+    }
+   ],
+   "sha256": "7aa86fc860ea456d658b3045677ec2516dbb2a3915662ff4569ede3fbfc32001"
+  },
+  {
+   "id": "read-all",
+   "name": "Read All",
+   "description": "One button to mark every unread channel and DM as read.",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "This tells Discord you've read everything, and it can't be undone. It only runs when you tap the button.",
+   "settings": [
+    {
+     "key": "markAll",
+     "label": "Mark everything as read",
+     "description": "Clears all unread markers and mention badges",
+     "type": "action"
+    }
+   ],
+   "platforms": [
+    "ios"
+   ],
+   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/read-all.js",
+   "privacy": [
+    {
+     "title": "Runs code",
+     "detail": "A script, read by a reviewer before it was listed."
+    },
+    {
+     "title": "Reads from Discord: which channels are unread",
+     "detail": "It stays on your device."
+    },
+    {
+     "title": "Looks inside Discord for a part it needs",
+     "detail": "With its own search, which the reviewer checked."
+    },
+    {
+     "title": "Acts only when you press its button: Mark everything as read",
+     "detail": "It asks Discord to do something you could do by hand. It never runs on its own."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+    }
+   ],
+   "sha256": "e65187d54bc1f69e7f2ada7a4ad8f0b1d40cb028884a2e67e88be0e8b5a3daba"
+  },
+  {
+   "id": "text-size",
+   "name": "Text Size",
+   "description": "Scales Discord's text up or down.",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
+   "settings": [
+    {
+     "key": "scale",
+     "label": "Size",
+     "type": "select",
+     "default": 1.1,
+     "options": [
+      {
+       "label": "85%",
+       "value": 0.85
+      },
+      {
+       "label": "90%",
+       "value": 0.9
+      },
+      {
+       "label": "110%",
+       "value": 1.1
+      },
+      {
+       "label": "120%",
+       "value": 1.2
+      },
+      {
+       "label": "135%",
+       "value": 1.35
+      }
+     ]
+    }
+   ],
+   "platforms": [
+    "ios"
+   ],
+   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-size.js",
+   "privacy": [
+    {
+     "title": "Runs code",
+     "detail": "A script, read by a reviewer before it was listed."
+    },
+    {
+     "title": "Changes how text looks",
+     "detail": "It doesn't read what the text says."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+    }
+   ],
+   "sha256": "730044029b71008e64e6d0121bc438745d5cb811d85c5588eb63a8215601816f"
+  },
+  {
+   "id": "text-tint",
+   "name": "Text Tint",
+   "description": "Gives text that has no colour of its own an accent colour.",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
+   "settings": [
+    {
+     "key": "color",
+     "label": "Colour",
+     "type": "select",
+     "default": "#b48cff",
+     "options": [
+      {
+       "label": "Lavender",
+       "value": "#b48cff"
+      },
+      {
+       "label": "Sky",
+       "value": "#7dc4ff"
+      },
+      {
+       "label": "Mint",
+       "value": "#7ee2b8"
+      },
+      {
+       "label": "Peach",
+       "value": "#ffb38a"
+      },
+      {
+       "label": "Rose",
+       "value": "#ff8fb1"
+      },
+      {
+       "label": "Gold",
+       "value": "#f5d76e"
+      }
+     ]
+    }
+   ],
+   "platforms": [
+    "ios"
+   ],
+   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-tint.js",
+   "privacy": [
+    {
+     "title": "Runs code",
+     "detail": "A script, read by a reviewer before it was listed."
+    },
+    {
+     "title": "Changes how text looks",
+     "detail": "It doesn't read what the text says."
+    },
+    {
+     "title": "Nothing leaves your device",
+     "detail": "Its code doesn't connect to the internet, and Prism turns it off if it ever tries."
+    }
+   ],
+   "sha256": "240c96b3dfc0ea64d96116091911f36df25062f5a17cc3aa752971c0fe634fa2"
+  }
+ ],
+ "themes": [
+  {
+   "id": "catppuccin-mocha",
+   "name": "Catppuccin Mocha",
+   "description": "Palette by Catppuccin (MIT).",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "palette": {
+    "bg": "#1e1e2e",
+    "secondary": "#181825",
+    "tertiary": "#11111b",
+    "floating": "#313244",
+    "raised": "#313244",
+    "text": "#cdd6f4",
+    "muted": "#a6adc8",
+    "accent": "#cba6f7",
+    "link": "#89b4fa",
+    "border": "#45475a"
+   }
+  },
+  {
+   "id": "dracula",
+   "name": "Dracula",
+   "description": "Palette by Dracula Theme (MIT).",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "palette": {
+    "bg": "#282a36",
+    "secondary": "#21222c",
+    "tertiary": "#191a21",
+    "floating": "#343746",
+    "raised": "#44475a",
+    "text": "#f8f8f2",
+    "muted": "#a9abb9",
+    "accent": "#bd93f9",
+    "link": "#8be9fd",
+    "border": "#44475a"
+   }
+  },
+  {
+   "id": "midnight",
+   "name": "Midnight",
+   "description": "Pure black, for OLED screens.",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "palette": {
+    "bg": "#000000",
+    "secondary": "#060608",
+    "tertiary": "#000000",
+    "floating": "#0e0e12",
+    "raised": "#131318",
+    "text": "#ececf1",
+    "muted": "#8e8e99",
+    "accent": "#8b7bff",
+    "link": "#7fa8ff",
+    "border": "#1d1d24"
+   }
+  },
+  {
+   "id": "night-sky-2",
+   "name": "Night Sky",
+   "version": "2026.11.28.0720",
+   "authors": [
+    "moonscraped"
+   ],
+   "palette": {
+    "bg": "#11053b",
+    "secondary": "#1f1d2e",
+    "tertiary": "#14121f",
+    "floating": "#26233a",
+    "raised": "#26233a",
+    "text": "#e0def4",
+    "muted": "#908caa",
+    "accent": "#c4a7e7",
+    "link": "#7a65ff",
+    "border": "#2a2740"
+   }
+  },
+  {
+   "id": "nord",
+   "name": "Nord",
+   "description": "Palette by Arctic Ice Studio (MIT).",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "palette": {
+    "bg": "#2e3440",
+    "secondary": "#2a2f3a",
+    "tertiary": "#242933",
+    "floating": "#3b4252",
+    "raised": "#3b4252",
+    "text": "#eceff4",
+    "muted": "#a3adbf",
+    "accent": "#88c0d0",
+    "link": "#81a1c1",
+    "border": "#434c5e"
+   }
+  },
+  {
+   "id": "rose-pine",
+   "name": "Rosé Pine",
+   "description": "Palette by Rosé Pine (MIT).",
+   "version": "1.0.0",
+   "authors": [
+    "Prism"
+   ],
+   "palette": {
+    "bg": "#191724",
+    "secondary": "#1f1d2e",
+    "tertiary": "#14121f",
+    "floating": "#26233a",
+    "raised": "#26233a",
+    "text": "#e0def4",
+    "muted": "#908caa",
+    "accent": "#c4a7e7",
+    "link": "#9ccfd8",
+    "border": "#2a2740"
+   }
+  }
+ ],
+ "blocked": {
+  "plugins": [],
+  "themes": []
+ }
+}

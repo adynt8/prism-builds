@@ -1,0 +1,1 @@
+{"v":1,"platform":"store","seq":1795890015,"sha256":"439471eb67155f186bdc21e0f46b750b2bbf4d43d0ec4ea27013cdeece90576b","sig":"MEQCIASD2zKG+zjZHlCLUrFvZKExKubmgtROX+67lob4wlhgAiAF70cKVTt+MLrPAi8IP48sqxe4nTxSSoQrce6my7LqnA=="}
