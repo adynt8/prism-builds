@@ -4,8 +4,8 @@
   {
    "id": "custom-font",
    "name": "Custom Font",
-   "description": "Replaces Discord's font with one built into iOS. Code stays monospaced.",
-   "version": "1.0.0",
+   "description": "Replaces Discord's font with one built into your device. Code stays monospaced.",
+   "version": "1.0.1",
    "authors": [
     "Prism"
    ],
@@ -53,9 +53,17 @@
     }
    ],
    "platforms": [
-    "ios"
+    "ios",
+    "desktop"
    ],
    "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/custom-font.js",
+   "desktop": {
+    "rules": [
+     {
+      "font": "$font"
+     }
+    ]
+   },
    "privacy": [
     {
      "title": "Runs code",
@@ -304,7 +312,7 @@
    "id": "read-all",
    "name": "Read All",
    "description": "One button to mark every unread channel and DM as read.",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "authors": [
     "Prism"
    ],
@@ -314,13 +322,18 @@
      "key": "markAll",
      "label": "Mark everything as read",
      "description": "Clears all unread markers and mention badges",
-     "type": "action"
+     "type": "action",
+     "run": "markAllRead"
     }
    ],
    "platforms": [
-    "ios"
+    "ios",
+    "desktop"
    ],
    "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/read-all.js",
+   "desktop": {
+    "rules": []
+   },
    "privacy": [
     {
      "title": "Runs code",
@@ -341,7 +354,7 @@
    "id": "text-size",
    "name": "Text Size",
    "description": "Scales Discord's text up or down.",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "authors": [
     "Prism"
    ],
@@ -377,9 +390,17 @@
     }
    ],
    "platforms": [
-    "ios"
+    "ios",
+    "desktop"
    ],
    "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-size.js",
+   "desktop": {
+    "rules": [
+     {
+      "textScale": "$scale"
+     }
+    ]
+   },
    "privacy": [
     {
      "title": "Runs code",
@@ -400,7 +421,7 @@
    "id": "text-tint",
    "name": "Text Tint",
    "description": "Gives text that has no colour of its own an accent colour.",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "authors": [
     "Prism"
    ],
@@ -440,9 +461,17 @@
     }
    ],
    "platforms": [
-    "ios"
+    "ios",
+    "desktop"
    ],
    "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-tint.js",
+   "desktop": {
+    "rules": [
+     {
+      "textColor": "$color"
+     }
+    ]
+   },
    "privacy": [
     {
      "title": "Runs code",
