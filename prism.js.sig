@@ -1,1 +1,1 @@
-{"v":1,"platform":"ios","seq":1795966745,"sha256":"14438e3932a12af069765e2a051712aacc6ed4156ea145943665575e7374e01b","sig":"MEQCIGp58r2B8BvRoXHBLUEOIko2qkmvJciszLQcsyt4kDeKAiAF51SNa8sxlbYwcv9lMf5PHGEqhPHPvBdTbfuoYkooTg=="}
+{"v":1,"platform":"ios","seq":1795967554,"sha256":"c28f7728b1dcf499d4a7e85c7c7c268625a4a398f3ff15558c484183e5a693d6","sig":"MEUCIAxvqusjB24bmFFNNLXsx1N/m76EVmLLWuGCeV+UmHnXAiEAuQbjtKQhUdx5mv03dwX4psZDrFAv+A1T120xtRTbBgM="}
