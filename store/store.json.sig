@@ -1,1 +1,1 @@
-{"v":1,"platform":"store","seq":1795922793,"sha256":"aa9a36bc46f70378d80988dfc49da4436696c85899e53c8a29f49b1a5e49fb43","sig":"MEUCIQCfR+dTN2oDqmM3qoCVWtnoSza/OrPjGGWiDKX1r9BZIAIgI6Ae0yMhXC/wdrlqWIM6luKOJo7mVvtNx28qOSwzbAk="}
+{"v":1,"platform":"store","seq":1795923666,"sha256":"726da2595d74189f854111875534deb599ccfbeff4c010e95814dad92dfec3cd","sig":"MEQCIB5Ilpo5pxVzzv1E0zm2LQS4PIUHDMUrlOT4wPUVklJUAiAB5ahFvQBXHoW0UMGHWvZorBX5UsRDW7C8rgHBrqYZpw=="}

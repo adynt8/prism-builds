@@ -5,7 +5,7 @@
    "id": "calm-chat",
    "name": "Calm Chat",
    "description": "Fewer things pulling at you while you read: the new-messages bar, the jump-to-latest button, unread pills and the wave sticker suggestion.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
@@ -41,37 +41,54 @@
    "rules": [
     {
      "hide": "new-messages-bar",
-     "when": "bar"
+     "if": [
+      {
+       "key": "bar"
+      }
+     ]
     },
     {
      "hide": "jump-to-present",
-     "when": "jump"
+     "if": [
+      {
+       "key": "jump"
+      }
+     ]
     },
     {
      "hide": "unread-bars",
-     "when": "pills"
+     "if": [
+      {
+       "key": "pills"
+      }
+     ]
     },
     {
      "hide": "sticker-greeting",
-     "when": "wave"
+     "if": [
+      {
+       "key": "wave"
+      }
+     ]
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -79,18 +96,17 @@
   {
    "id": "custom-font",
    "name": "Custom Font",
-   "description": "Replaces Discord's font with one built into your device. Code stays monospaced.",
-   "version": "1.0.1",
+   "description": "Replaces Discord's font with one built into your device. Code stays monospaced and bold stays bold.",
+   "version": "2.0.0",
    "authors": [
     "Pillar"
    ],
-   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
+   "note": "On iPhone, chat messages are drawn by iOS itself and may keep Discord's font.",
    "settings": [
     {
      "key": "font",
      "label": "Font",
      "type": "select",
-     "default": "Avenir Next",
      "options": [
       {
        "label": "System (San Francisco)",
@@ -124,25 +140,26 @@
        "label": "Menlo",
        "value": "Menlo"
       }
-     ]
+     ],
+     "default": "Avenir Next"
+    }
+   ],
+   "rules": [
+    {
+     "text": {
+      "font": "$font"
+     }
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
-   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/custom-font.js",
-   "desktop": {
-    "rules": [
-     {
-      "font": "$font"
-     }
-    ]
-   },
+   "language": "psl",
    "privacy": [
     {
-     "title": "Runs code",
-     "detail": "A script, read by a reviewer before it was listed."
+     "title": "No code",
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Changes how text looks",
@@ -150,16 +167,16 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
-   "sha256": "7429d32be58553ded1ecec426958e9b58987269ebb8d620b4a6a301709925036"
+   "main": ""
   },
   {
    "id": "declutter",
    "name": "Declutter",
    "description": "Hides extras you may not want: the gift button, nameplates, avatar decorations, profile effects, server tags, the typing line, Nitro offers, the shop button and pop-up tips.",
-   "version": "2.1.0",
+   "version": "2.2.0",
    "authors": [
     "Pillar"
    ],
@@ -168,16 +185,16 @@
     {
      "key": "gift",
      "label": "Hide the gift button",
-     "description": "In the message box",
      "type": "switch",
-     "default": true
+     "default": true,
+     "description": "In the message box"
     },
     {
      "key": "nameplates",
      "label": "Hide nameplates",
-     "description": "The decorative backgrounds behind names in lists",
      "type": "switch",
-     "default": true
+     "default": true,
+     "description": "The decorative backgrounds behind names in lists"
     },
     {
      "key": "decorations",
@@ -188,37 +205,37 @@
     {
      "key": "effects",
      "label": "Hide profile effects",
-     "description": "Animated effects on profiles",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "Animated effects on profiles"
     },
     {
      "key": "tags",
      "label": "Hide server tags",
-     "description": "The small server badges next to names",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "The small server badges next to names"
     },
     {
      "key": "typing",
      "label": "Hide the typing line",
-     "description": "\"Someone is typing\" above the message box",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "\"Someone is typing\" above the message box"
     },
     {
      "key": "upsells",
      "label": "Hide Nitro offers",
-     "description": "On your profile and in settings",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "On your profile and in settings"
     },
     {
      "key": "shop",
      "label": "Hide the shop button",
-     "description": "On your own profile tab",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "On your own profile tab"
     },
     {
      "key": "orbs",
@@ -229,9 +246,9 @@
     {
      "key": "tips",
      "label": "Hide pop-up tips",
-     "description": "The bubbles that point at new features",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "The bubbles that point at new features"
     },
     {
      "key": "newBadges",
@@ -242,73 +259,126 @@
     {
      "key": "nudges",
      "label": "Hide chat banners",
-     "description": "Suggestions above the message box",
      "type": "switch",
-     "default": false
+     "default": false,
+     "description": "Suggestions above the message box"
     }
    ],
    "rules": [
     {
      "hide": "gift-button",
-     "when": "gift"
+     "if": [
+      {
+       "key": "gift"
+      }
+     ]
     },
     {
      "hide": "nameplates",
-     "when": "nameplates"
+     "if": [
+      {
+       "key": "nameplates"
+      }
+     ]
     },
     {
      "hide": "avatar-decorations",
-     "when": "decorations"
+     "if": [
+      {
+       "key": "decorations"
+      }
+     ]
     },
     {
      "hide": "profile-effects",
-     "when": "effects"
+     "if": [
+      {
+       "key": "effects"
+      }
+     ]
     },
     {
      "hide": "server-tags",
-     "when": "tags"
+     "if": [
+      {
+       "key": "tags"
+      }
+     ]
     },
     {
      "hide": "typing-indicator",
-     "when": "typing"
+     "if": [
+      {
+       "key": "typing"
+      }
+     ]
     },
     {
      "hide": "nitro-upsells",
-     "when": "upsells"
+     "if": [
+      {
+       "key": "upsells"
+      }
+     ]
     },
     {
      "hide": "shop-button",
-     "when": "shop"
+     "if": [
+      {
+       "key": "shop"
+      }
+     ]
     },
     {
      "hide": "orbs-balance",
-     "when": "orbs"
+     "if": [
+      {
+       "key": "orbs"
+      }
+     ]
     },
     {
      "hide": "tips",
-     "when": "tips"
+     "if": [
+      {
+       "key": "tips"
+      }
+     ]
     },
     {
      "hide": "new-badges",
-     "when": "newBadges"
+     "if": [
+      {
+       "key": "newBadges"
+      }
+     ]
     },
     {
      "hide": "chat-nudges",
-     "when": "nudges"
+     "if": [
+      {
+       "key": "nudges"
+      }
+     ]
     }
    ],
+   "platforms": [
+    "ios",
+    "desktop"
+   ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -317,7 +387,7 @@
    "id": "member-count",
    "name": "Member Count",
    "description": "Shows a server's online and total member counts next to its name.",
-   "version": "1.1.0",
+   "version": "2.0.0",
    "authors": [
     "Pillar"
    ],
@@ -327,7 +397,6 @@
      "key": "show",
      "label": "Next to the server name",
      "type": "select",
-     "default": "both",
      "options": [
       {
        "label": "Online and members",
@@ -345,67 +414,112 @@
        "label": "Off",
        "value": "off"
       }
-     ]
+     ],
+     "default": "both"
     },
     {
      "key": "chatHeader",
      "label": "Discord's member count in the chat header",
-     "description": "Turns on Discord's own, normally hidden, count under the channel name",
      "type": "switch",
-     "default": true
+     "default": true,
+     "description": "Turns on Discord's own, normally hidden, count under the channel name"
+    }
+   ],
+   "rules": [
+    {
+     "show": "chat-header-member-count",
+     "if": [
+      {
+       "key": "chatHeader"
+      }
+     ]
+    },
+    {
+     "add": {
+      "after": "server.name",
+      "text": "  ·  {server.online} online / {server.members}"
+     },
+     "if": [
+      {
+       "key": "show",
+       "is": "both"
+      }
+     ]
+    },
+    {
+     "add": {
+      "after": "server.name",
+      "text": "  ·  {server.members}"
+     },
+     "if": [
+      {
+       "key": "show",
+       "is": "members"
+      }
+     ]
+    },
+    {
+     "add": {
+      "after": "server.name",
+      "text": "  ·  {server.online} online"
+     },
+     "if": [
+      {
+       "key": "show",
+       "is": "online"
+      }
+     ]
     }
    ],
    "platforms": [
     "ios"
    ],
-   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/member-count.js",
+   "language": "psl",
    "privacy": [
     {
-     "title": "Runs code",
-     "detail": "A script, read by a reviewer before it was listed."
+     "title": "No code",
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
      "detail": "Only on your screen."
     },
     {
-     "title": "Reads text on your screen",
-     "detail": "To find the text it changes. What it reads stays on your device."
-    },
-    {
-     "title": "Reads from Discord: which server you're looking at, server names, server member counts",
-     "detail": "It stays on your device."
+     "title": "Reads from Discord: server names, server member counts",
+     "detail": "To add it to text on your screen. It stays on your device."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
-   "sha256": "7aa86fc860ea456d658b3045677ec2516dbb2a3915662ff4569ede3fbfc32001"
+   "main": ""
   },
   {
    "id": "no-shouting",
    "name": "No Shouting",
    "description": "Section headings in normal case instead of capitals.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
    "note": "Only changes your own screen. Screens already open update when you reopen them.",
+   "settings": [],
    "rules": [
     {
-     "textStyle": {
-      "textTransform": "none"
+     "text": {
+      "case": "normal"
      }
     }
    ],
    "platforms": [
     "ios"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Changes how text looks",
@@ -413,7 +527,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -422,11 +536,12 @@
    "id": "no-voice-messages",
    "name": "No Voice Messages",
    "description": "Hides the microphone button in the message box, so you never send a voice message by accident.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
    "note": "Only changes your own screen. Screens already open update when you reopen them.",
+   "settings": [],
    "rules": [
     {
      "hide": "voice-message-button"
@@ -435,18 +550,19 @@
    "platforms": [
     "ios"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -455,7 +571,7 @@
    "id": "quiet-members",
    "name": "Quiet Members",
    "description": "Calmer member lists: hides what people are playing and leaderboard badges.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
@@ -477,29 +593,38 @@
    "rules": [
     {
      "hide": "activity-status",
-     "when": "activity"
+     "if": [
+      {
+       "key": "activity"
+      }
+     ]
     },
     {
      "hide": "leaderboard-badges",
-     "when": "leaderboard"
+     "if": [
+      {
+       "key": "leaderboard"
+      }
+     ]
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -508,49 +633,51 @@
    "id": "read-all",
    "name": "Read All",
    "description": "One button to mark every unread channel and DM as read.",
-   "version": "1.1.1",
+   "version": "2.0.0",
    "authors": [
     "Pillar"
    ],
-   "note": "This tells Discord you've read everything, and it can't be undone. It only runs when you tap the button.",
+   "note": "This tells Discord you've read everything, and it can't be undone. It only runs when you press the button.",
    "settings": [
     {
      "key": "markAll",
      "label": "Mark everything as read",
-     "description": "Clears all unread markers and mention badges",
      "type": "action",
-     "run": "markAllRead"
+     "description": "Clears all unread markers and mention badges"
+    }
+   ],
+   "rules": [
+    {
+     "button": "markAll",
+     "action": "mark-all-read"
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
-   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/read-all.js",
-   "desktop": {
-    "rules": []
-   },
+   "language": "psl",
    "privacy": [
     {
-     "title": "Runs code",
-     "detail": "A script, read by a reviewer before it was listed."
+     "title": "No code",
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
-     "title": "Acts only when you press its button: Mark everything as read",
-     "detail": "It asks Discord to do something you could do by hand. It never runs on its own."
+     "title": "Acts only when you press its button: Marks everything as read",
+     "detail": "Pillar does it, with Discord's own action. It never runs on its own."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
-   "sha256": "a5441fe9223ef6ac0204cb5f868ceb535fa6238ab9afb081e01725878d8573e6"
+   "main": ""
   },
   {
    "id": "simple-profiles",
    "name": "Simple Profiles",
    "description": "Profiles with just the person: hides activity cards, badges, statuses, connections, mutuals, join dates and wishlists. One switch each.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
@@ -603,48 +730,77 @@
    "rules": [
     {
      "hide": "activity-cards",
-     "when": "activity"
+     "if": [
+      {
+       "key": "activity"
+      }
+     ]
     },
     {
      "hide": "profile-badges",
-     "when": "badges"
+     "if": [
+      {
+       "key": "badges"
+      }
+     ]
     },
     {
      "hide": "custom-status",
-     "when": "status"
+     "if": [
+      {
+       "key": "status"
+      }
+     ]
     },
     {
      "hide": "profile-connections",
-     "when": "connections"
+     "if": [
+      {
+       "key": "connections"
+      }
+     ]
     },
     {
      "hide": "profile-mutuals",
-     "when": "mutuals"
+     "if": [
+      {
+       "key": "mutuals"
+      }
+     ]
     },
     {
      "hide": "join-dates",
-     "when": "dates"
+     "if": [
+      {
+       "key": "dates"
+      }
+     ]
     },
     {
      "hide": "wishlists",
-     "when": "wishlists"
+     "if": [
+      {
+       "key": "wishlists"
+      }
+     ]
     }
    ],
    "platforms": [
     "ios"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -653,17 +809,16 @@
    "id": "text-size",
    "name": "Text Size",
    "description": "Scales Discord's text up or down.",
-   "version": "1.0.1",
+   "version": "2.0.0",
    "authors": [
     "Pillar"
    ],
-   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
+   "note": "On iPhone, chat messages are drawn by iOS itself and may keep their size.",
    "settings": [
     {
      "key": "scale",
      "label": "Size",
      "type": "select",
-     "default": 1.1,
      "options": [
       {
        "label": "85%",
@@ -685,25 +840,26 @@
        "label": "135%",
        "value": 1.35
       }
-     ]
+     ],
+     "default": 1.1
+    }
+   ],
+   "rules": [
+    {
+     "text": {
+      "size": "$scale"
+     }
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
-   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-size.js",
-   "desktop": {
-    "rules": [
-     {
-      "textScale": "$scale"
-     }
-    ]
-   },
+   "language": "psl",
    "privacy": [
     {
-     "title": "Runs code",
-     "detail": "A script, read by a reviewer before it was listed."
+     "title": "No code",
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Changes how text looks",
@@ -711,26 +867,24 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
-   "sha256": "730044029b71008e64e6d0121bc438745d5cb811d85c5588eb63a8215601816f"
+   "main": ""
   },
   {
    "id": "text-tint",
    "name": "Text Tint",
    "description": "Gives text that has no colour of its own an accent colour.",
-   "version": "1.0.1",
+   "version": "2.0.0",
    "authors": [
     "Pillar"
    ],
-   "note": "Changes Discord's React Native text. On iOS, chat messages are drawn natively and may not change.",
    "settings": [
     {
      "key": "color",
      "label": "Colour",
      "type": "select",
-     "default": "#b48cff",
      "options": [
       {
        "label": "Lavender",
@@ -756,25 +910,26 @@
        "label": "Gold",
        "value": "#f5d76e"
       }
-     ]
+     ],
+     "default": "#b48cff"
+    }
+   ],
+   "rules": [
+    {
+     "text": {
+      "color": "$color"
+     }
     }
    ],
    "platforms": [
     "ios",
     "desktop"
    ],
-   "main": "https://raw.githubusercontent.com/adynt8/prism-store/main/plugins/text-tint.js",
-   "desktop": {
-    "rules": [
-     {
-      "textColor": "$color"
-     }
-    ]
-   },
+   "language": "psl",
    "privacy": [
     {
-     "title": "Runs code",
-     "detail": "A script, read by a reviewer before it was listed."
+     "title": "No code",
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Changes how text looks",
@@ -782,20 +937,21 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "Its code doesn't connect to the internet, and Pillar turns it off if it ever tries."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
-   "sha256": "240c96b3dfc0ea64d96116091911f36df25062f5a17cc3aa752971c0fe634fa2"
+   "main": ""
   },
   {
    "id": "tidy-server-list",
    "name": "Tidy Server List",
    "description": "Ends the server list with your last server: hides the add-a-server button.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
    "note": "Only changes your own screen. Screens already open update when you reopen them.",
+   "settings": [],
    "rules": [
     {
      "hide": "create-server-button"
@@ -805,18 +961,19 @@
     "ios",
     "desktop"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Hides or shows parts of Discord",
-     "detail": "Only parts Pillar has a name for, and only on your screen."
+     "detail": "Only on your screen."
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
@@ -825,33 +982,28 @@
    "id": "typewriter",
    "name": "Typewriter",
    "description": "Sets Discord in a typewriter face. American Typewriter on iPhone, Courier New on computers.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "authors": [
     "Pillar"
    ],
    "note": "Only changes your own screen. Screens already open update when you reopen them.",
+   "settings": [],
    "rules": [
     {
-     "textStyle": {
-      "fontFamily": "American Typewriter"
+     "text": {
+      "font": "American Typewriter"
      }
     }
    ],
-   "desktop": {
-    "rules": [
-     {
-      "font": "Courier New"
-     }
-    ]
-   },
    "platforms": [
     "ios",
     "desktop"
    ],
+   "language": "psl",
    "privacy": [
     {
      "title": "No code",
-     "detail": "It's a list of instructions that Pillar carries out. It can't run anything of its own."
+     "detail": "Written in PSL: Pillar carries out each line, and it can only use what Pillar allows."
     },
     {
      "title": "Changes how text looks",
@@ -859,7 +1011,7 @@
     },
     {
      "title": "Nothing leaves your device",
-     "detail": "It has no way to connect to the internet or read your account."
+     "detail": "PSL has no way to connect to the internet or read your account."
     }
    ],
    "main": ""
